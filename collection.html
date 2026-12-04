@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Fort Roota Shoe Store casual, executive and outdoor footwear.">
+    <title>Shoe Collection | Fort Roota Shoe Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">FR</span><span><strong>Fort Roota</strong><small>Shoe Store</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="visually-hidden">Toggle navigation</span><span aria-hidden="true">&#9776;</span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a class="active" href="collection.html" aria-current="page">Collection</a><a href="why-us.html">Why Us</a><a href="fit-guide.html">Fit Guide</a><a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main id="main-content">
+        <header class="page-hero"><div><p class="eyebrow">Choose your pair</p><h1>Shoe collection</h1></div></header>
+        <div class="store-layout">
+            <section aria-labelledby="collection-title">
+                <h2 id="collection-title" class="visually-hidden">Available shoes</h2>
+                <div class="all-products" id="productList"></div>
+            </section>
+            <aside class="cart" aria-labelledby="order-title">
+                <h2 id="order-title">Order planner</h2>
+                <div class="table-scroll">
+                    <table>
+                        <thead><tr><th scope="col">Pair</th><th scope="col">Options</th><th scope="col">Qty</th><th scope="col">Total</th><th scope="col"><span class="visually-hidden">Remove</span></th></tr></thead>
+                        <tbody id="cartItems"></tbody>
+                    </table>
+                </div>
+                <p class="cart-empty" id="cartEmpty">No pairs added yet.</p>
+                <p class="cart-total" aria-live="polite">Estimated total: $<span id="total">0.00</span></p>
+                <a class="button button-primary" href="contact.html">Send this request</a>
+            </aside>
+        </div>
+        <template id="productTemplate">
+            <form class="product-card" novalidate>
+                <img alt="">
+                <h3></h3>
+                <p class="price"></p>
+                <label class="size-label">Size</label><select class="size"></select>
+                <label class="color-label">Colour</label><select class="color"></select>
+                <label class="pairs-label">Number of pairs</label><input class="pairs" type="number" required min="1" step="1" value="1">
+                <button class="add-button button" type="submit">Add to planner</button>
+            </form>
+        </template>
+    </main>
+    <footer class="site-footer">
+        <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FR</span><span><strong>Fort Roota</strong><small>Shoe Store</small></span></a><p>Footwear for your journey.</p></div>
+        <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="why-us.html">Why Us</a><a href="fit-guide.html">Fit Guide</a><a href="contact.html">Contact</a></nav>
+        <p class="copyright">&copy; <span id="year"></span> Fort Roota Shoe Store</p>
+    </footer>
+    <script src="javascript.js" defer></script>
+</body>
+</html>

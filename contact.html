@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Fort Roota Shoe Store for fitting help, opening hours or an order request.">
+    <title>Contact | Fort Roota Shoe Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">FR</span><span><strong>Fort Roota</strong><small>Shoe Store</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="visually-hidden">Toggle navigation</span><span aria-hidden="true">&#9776;</span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="why-us.html">Why Us</a><a href="fit-guide.html">Fit Guide</a><a class="active" href="contact.html" aria-current="page">Contact</a></nav>
+    </header>
+    <main id="main-content">
+        <header class="page-hero"><div><p class="eyebrow">Speak with the store</p><h1>Contact Fort Roota</h1></div></header>
+        <section class="section" aria-label="Contact information and message form">
+            <div class="contact-grid">
+                <article class="contact-details">
+                    <p class="eyebrow">Store details</p>
+                    <h2>Visit or get in touch</h2>
+                    <dl>
+                        <dt>Address</dt><dd>Fort Roota Shoe Store — confirm the complete address with the client before launch.</dd>
+                        <dt>Telephone</dt><dd>Insert the verified local telephone number before launch.</dd>
+                        <dt>Email</dt><dd>Insert the verified store email before launch.</dd>
+                        <dt>Opening hours</dt><dd>Confirm opening days and times with the client before launch.</dd>
+                    </dl>
+                </article>
+                <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p class="visually-hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
+                    <p class="eyebrow">Send a message</p>
+                    <div class="form-grid">
+                        <div class="form-field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+                        <div class="form-field"><label for="email">Email or phone</label><input id="email" name="contact" type="text" autocomplete="email" required></div>
+                        <div class="form-field full"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required></div>
+                        <div class="form-field full"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+                        <div class="form-field full"><button class="button button-primary" type="submit">Send message</button></div>
+                    </div>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FR</span><span><strong>Fort Roota</strong><small>Shoe Store</small></span></a><p>Footwear for your journey.</p></div><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="why-us.html">Why Us</a><a href="fit-guide.html">Fit Guide</a></nav><p class="copyright">&copy; <span id="year"></span> Fort Roota Shoe Store</p></footer>
+    <script src="javascript.js" defer></script>
+</body>
+</html>

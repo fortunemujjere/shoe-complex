@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fort Roota Shoe Store offers stylish, comfortable shoes for everyday, executive and outdoor use.">
+    <title>Fort Roota Shoe Store | Find Your Perfect Pair</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Fort Roota Shoe Store home">
+            <span class="brand-mark" aria-hidden="true">FR</span>
+            <span>
+                <strong>Fort Roota</strong>
+                <small>Shoe Store</small>
+            </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+            <span class="visually-hidden">Toggle navigation</span>
+            <span aria-hidden="true">&#9776;</span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="fit-guide.html">Fit Guide</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>g
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Local style. Personal service.</p>
+                <h1 id="hero-title">The right pair changes how you move.</h1>
+                <p>Find everyday trainers, executive shoes and rugged boots with help from a local team that makes choosing simple.</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="collection.html">Explore the collection</a>
+                    <a class="button button-secondary" href="#shoe-finder">Find my shoes</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Featured leather shoe">
+                <span class="sole-trail" aria-hidden="true"></span>
+                <img src="images/hamza-ali-rAkB3se5Ww4-unsplash.jpg" alt="Grey and red running shoe presented against a dark background">
+            </div>
+        </section>
+
+        <section class="benefit-strip" aria-label="Fort Roota benefits">
+            <article>
+                <span class="benefit-number">01</span>
+                <h2>Personal guidance</h2>
+                <p>Get help choosing the right size, style and fit.</p>
+            </article>
+            <article>
+                <span class="benefit-number">02</span>
+                <h2>Styles for every day</h2>
+                <p>Casual, executive and outdoor pairs in one collection.</p>
+            </article>
+            <article>
+                <span class="benefit-number">03</span>
+                <h2>Simple ordering</h2>
+                <p>Choose your options, review a total and send it to the store.</p>
+            </article>
+        </section>
+
+        <section class="section" aria-labelledby="featured-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">The favourites</p>
+                    <h2 id="featured-title">Featured pairs</h2>
+                </div>
+                <a class="text-link" href="collection.html">View all shoes <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <img src="images/addidas.webp.webp" alt="Adidas Samba style shoe">
+                    <div><p>Everyday classic</p><h3>Adidas Samba Classic</h3><span>From $50</span></div>
+                </article>
+                <article class="featured-card">
+                    <img src="images/oxford.webp.webp" alt="Brown executive Oxford shoe">
+                    <div><p>Executive</p><h3>Oxford Executive</h3><span>From $120</span></div>
+                </article>
+                <article class="featured-card">
+                    <img src="images/9060.webp.webp" alt="New Balance 9060 trainer">
+                    <div><p>Comfort trainer</p><h3>New Balance 9060</h3><span>From $80</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="finder-section" id="shoe-finder" aria-labelledby="finder-title">
+            <div class="finder-intro">
+                <p class="eyebrow">Signature shoe finder</p>
+                <h2 id="finder-title">Tell us where you are going.</h2>
+                <p>Choose an occasion and preference. We will recommend a pair from the Fort Roota collection.</p>
+            </div>
+            <form id="shoeFinder" class="finder-form" novalidate>
+                <fieldset>
+                    <legend>What is the shoe for?</legend>
+                    <label><input type="radio" name="occasion" value="casual" checked> Everyday</label>
+                    <label><input type="radio" name="occasion" value="work"> Work</label>
+                    <label><input type="radio" name="occasion" value="active"> Sport or travel</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Which look do you prefer?</legend>
+                    <label><input type="radio" name="style" value="light" checked> Light</label>
+                    <label><input type="radio" name="style" value="dark"> Dark</label>
+                    <label><input type="radio" name="style" value="classic"> Classic</label>
+                </fieldset>
+                <button class="button button-primary" type="submit">Find my pair</button>
+            </form>
+            <div id="finderResult" class="finder-result" role="status" aria-live="polite" hidden>
+                <p class="eyebrow">Your match</p>
+                <h3 id="finderResultTitle"></h3>
+                <p id="finderResultText"></p>
+                <a id="finderResultLink" class="button button-dark" href="collection.html">View this pair</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <a class="brand footer-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">FR</span>
+                <span><strong>Fort Roota</strong><small>Shoe Store</small></span>
+            </a>
+            <p>Footwear for your journey.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+            <a href="collection.html">Collection</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="fit-guide.html">Fit Guide</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p class="copyright">&copy; <span id="year"></span> Fort Roota Shoe Store</p>
+    </footer>
+    <script src="javascript.js" defer></script>
+</body>
+</html>
