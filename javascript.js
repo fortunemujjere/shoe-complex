@@ -1,4 +1,21 @@
+function setupWhatsAppShareLinks() {
+    const shareLinks = document.querySelectorAll("[data-whatsapp-share]");
+    if (shareLinks.length === 0) {
+        return;
+    }
 
+    const message = "Check out Fort Roota Shoe Store: " + window.location.href;
+    const shareUrl = "https://wa.me/?text=" + encodeURIComponent(message);
+
+    shareLinks.forEach(function (link) {
+        link.href = shareUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.hidden = false;
+    });
+}
+
+setupWhatsAppShareLinks();
 const yearElement = document.getElementById("year");
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
